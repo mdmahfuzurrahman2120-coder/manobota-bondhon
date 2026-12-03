@@ -3,6 +3,7 @@ import { Noto_Serif_Bengali, Hind_Siliguri, JetBrains_Mono } from "next/font/goo
 import "./globals.css";
 import Header from "@/components/Header";
 import WarningBanner from "@/components/WarningBanner";
+import InstallPrompt from "@/components/InstallPrompt";
 import Footer from "@/components/Footer";
 import { ComplaintProvider } from "@/components/ComplaintContext";
 
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ComplaintProvider>
           <Header />
           <WarningBanner />
+          <InstallPrompt />
           <main className="min-h-[60vh]">{children}</main>
           <Footer />
         </ComplaintProvider>
