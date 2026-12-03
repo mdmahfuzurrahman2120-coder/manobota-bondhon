@@ -17,7 +17,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://manobotabondhon.org"),
+  metadataBase: new URL("https://manobota-bondhon.vercel.app"),
   title: "মানবতার বন্ধন নওগাঁ | MBBCS Naogaon - Blood Circle Society",
   description:
     "মানবতার বন্ধন ব্লাড সার্কেল সোসাইটি নওগাঁ (স্থাপিত ২০২৪) — নওগাঁর ১১টি থানার স্বেচ্ছাসেবী রক্তদাতাদের নেটওয়ার্ক। বিনামূল্যে ডোনার খুঁজুন, রক্ত দিন, জীবন বাঁচান। | Manobota Bondhon (MBBCS Naogaon) — a free voluntary blood donor network across all 11 thanas of Naogaon, Bangladesh. Find blood donors, donate blood, save lives.",
