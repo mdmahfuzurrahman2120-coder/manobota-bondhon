@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-hind), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jbmono), ui-monospace, monospace;
+  --font-serif: var(--font-noto), ui-serif, Georgia, serif;
+}
+
+body {
+  /* কুল স্লেট-ব্লু বেস + ক্রিমসন ও নেভি অ্যাম্বিয়েন্ট গ্র্যাডিয়েন্ট */
+  background:
+    radial-gradient(1100px 550px at 88% -8%, rgba(184, 29, 24, 0.11), transparent 62%),
+    radial-gradient(900px 650px at -5% 105%, rgba(15, 23, 42, 0.16), transparent 58%),
+    radial-gradient(700px 400px at 55% 45%, rgba(184, 29, 24, 0.05), transparent 60%),
+    #dce3ec;
+  color: #101418;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: var(--font-noto), ui-serif, Georgia, serif;
+}
+
+/* হিরোর ডট-গ্রিড টেক্সচার */
+.dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* স্ক্রলবার */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0d0f14; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #b81d18; }
