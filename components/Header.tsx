@@ -7,6 +7,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { Menu, X, Megaphone, LogIn, LayoutDashboard, LogOut } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import { useComplaint } from "./ComplaintContext";
+import { CONTACT_EMAIL, FacebookButton, MailButton } from "./SocialLinks";
 
 const NAV = [
   { href: "/", label: "হোম" },
@@ -86,6 +87,10 @@ export default function Header() {
               <LogIn size={15} /> লগইন / নিবন্ধন
             </Link>
           )}
+          <span className="ml-1 flex items-center gap-1.5 border-l border-white/10 pl-2">
+            <FacebookButton />
+            <MailButton />
+          </span>
         </div>
 
         <div className="ml-auto flex items-center gap-2 lg:hidden">
@@ -112,6 +117,15 @@ export default function Header() {
               <Link href="/login" onClick={() => setMenuOpen(false)}
                 className="flex-1 rounded-lg bg-[#b81d18] px-3 py-2 text-center text-sm font-semibold text-white">লগইন / নিবন্ধন</Link>
             )}
+          </div>
+          <div className="flex items-center justify-between gap-2 border-t border-white/10 py-3">
+            <a href={`mailto:${CONTACT_EMAIL}`} className="flex min-w-0 items-center gap-2 text-sm text-slate-300 transition hover:text-white">
+              <span className="truncate">{CONTACT_EMAIL}</span>
+            </a>
+            <span className="flex shrink-0 items-center gap-2">
+              <FacebookButton />
+              <MailButton />
+            </span>
           </div>
         </div>
       )}
